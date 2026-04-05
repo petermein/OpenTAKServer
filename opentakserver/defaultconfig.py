@@ -228,6 +228,7 @@ class DefaultConfig:
         "Username can contain only letters, numbers, underscores, and periods",
         "error",
     )
+    OTS_SOCKETIO_CORS_ALLOWED_ORIGINS = None
 
     SCHEDULER_API_ENABLED = False
     JOBS = [

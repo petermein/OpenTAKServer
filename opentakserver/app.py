@@ -148,6 +148,7 @@ def init_extensions(app):
         app,
         logger=socketio_logger,
         ping_timeout=1,
+        cors_allowed_origins=app.config.get("OTS_SOCKETIO_CORS_ALLOWED_ORIGINS"),
         message_queue="amqp://" + app.config.get("OTS_RABBITMQ_SERVER_ADDRESS"),
     )
 
